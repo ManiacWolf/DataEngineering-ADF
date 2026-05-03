@@ -1,0 +1,25 @@
+{
+	"name": "adfgoldbatch1718",
+	"properties": {
+		"globalParameters": {
+			"Container": {
+				"type": "string",
+				"value": "gen2container"
+			},
+			"TargetPath": {
+				"type": "string",
+				"value": "target/New_Folder"
+			}
+		},
+		"trustModeClaimForMi": {
+			"value": "Enabled",
+			"editable": true
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "32e3fd83-1b77-4389-a602-c05c8ce75729",
+		"tenantId": "a0c746b8-27c1-400e-b02d-a48028d472f4"
+	}
+}

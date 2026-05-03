@@ -1,0 +1,13 @@
+{
+	"name": "ds_target_LookUp_IncrementalLoad",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "ls_adls_sql",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "AzureSqlTable",
+		"schema": []
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

@@ -1,0 +1,55 @@
+{
+	"name": "pl_ScriptActivity",
+	"properties": {
+		"activities": [
+			{
+				"name": "Script1",
+				"type": "Script",
+				"dependsOn": [],
+				"policy": {
+					"timeout": "0.12:00:00",
+					"retry": 0,
+					"retryIntervalInSeconds": 30,
+					"secureOutput": false,
+					"secureInput": false
+				},
+				"userProperties": [],
+				"linkedServiceName": {
+					"referenceName": "ls_adls_sql",
+					"type": "LinkedServiceReference"
+				},
+				"typeProperties": {
+					"scripts": [
+						{
+							"type": "Query",
+							"text": "PRINT 'start of the statement'\nselect * from salesitems\nPRINT 'Endof the statement'"
+						},
+						{
+							"type": "NonQuery",
+							"text": "create table scripttable(\n    tablename varchar(20),\n    table_status varchar(10)\n)"
+						},
+						{
+							"parameters": [
+								{
+									"name": "Name",
+									"type": "String",
+									"value": "Dube",
+									"direction": "Input"
+								}
+							],
+							"type": "Query",
+							"text": "Select * from dbo.IPLTeams\nwhere Player_Name = @Name"
+						}
+					],
+					"scriptBlockExecutionTimeout": "02:00:00"
+				}
+			}
+		],
+		"folder": {
+			"name": "Dev"
+		},
+		"annotations": [],
+		"lastPublishTime": "2026-05-01T07:42:07Z"
+	},
+	"type": "Microsoft.DataFactory/factories/pipelines"
+}
