@@ -1,0 +1,45 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "adfgoldbatch1718"
+		},
+		"ls_adls_batch1718_accountKey": {
+			"value": ""
+		},
+		"ls_adls_sql_password": {
+			"value": ""
+		},
+		"ls_sql_database_target_password": {
+			"value": ""
+		},
+		"ls_adls_batch1718_properties_typeProperties_url": {
+			"value": "https://adlsgoldbatch1718.dfs.core.windows.net/"
+		},
+		"ls_adls_sql_properties_typeProperties_server": {
+			"value": "adfgoldbatch1718.database.windows.net"
+		},
+		"ls_adls_sql_properties_typeProperties_database": {
+			"value": "goldbatch1718dev"
+		},
+		"ls_adls_sql_properties_typeProperties_userName": {
+			"value": "ankurbansal012"
+		},
+		"ls_sql_database_target_properties_typeProperties_server": {
+			"value": "adfgoldbatch1718target.database.windows.net"
+		},
+		"ls_sql_database_target_properties_typeProperties_database": {
+			"value": "AzuretargetDB"
+		},
+		"ls_sql_database_target_properties_typeProperties_userName": {
+			"value": "ankurbansal012"
+		},
+		"containerUri": {
+			"value": ""
+		},
+		"containerSasToken": {
+			"value": ""
+		}
+	}
+}
